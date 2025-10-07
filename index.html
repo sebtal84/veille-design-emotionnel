@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design émotionnel & expérience web</title>
+    <style>
+      /* ---- STYLES GLOBAUX ---- */
+      body {
+        font-family: "Poppins", Arial, sans-serif;
+        margin: 0;
+        background-color: #fffaf6;
+        color: #333;
+        scroll-behavior: smooth;
+      }
+      h1,
+      h2,
+      h3 {
+        color: #2e2e2e;
+      }
+      section {
+        padding: 80px 10%;
+        text-align: center;
+      }
+      img {
+        max-width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        margin-top: 20px;
+      }
+      a {
+        color: #e67e22;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* ---- HEADER ---- */
+      header {
+        background: linear-gradient(135deg, #ffbe88, #b4f8c8, #e4b0ff);
+        color: #2e2e2e;
+        text-align: center;
+        padding: 120px 20px;
+        animation: fadeIn 2s ease-in;
+      }
+      header h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+      header p {
+        font-size: 1.2em;
+        color: #333;
+      }
+      .btn {
+        display: inline-block;
+        background: #e67e22;
+        color: #fff;
+        padding: 12px 24px;
+        border-radius: 8px;
+        margin-top: 20px;
+        transition: 0.3s;
+      }
+      .btn:hover {
+        background: #d35400;
+      }
+
+      /* ---- SECTIONS ---- */
+      .section-title {
+        font-size: 2em;
+        margin-bottom: 20px;
+        color: #2e2e2e;
+      }
+      .content {
+        max-width: 900px;
+        margin: auto;
+        line-height: 1.7em;
+        font-size: 1.1em;
+      }
+
+      /* ---- LEVIERS ---- */
+      .leviers {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 20px;
+        margin-top: 40px;
+      }
+      .levier {
+        background: #ffffffc8;
+        border-radius: 16px;
+        padding: 20px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+      .levier:hover {
+        transform: scale(1.05);
+      }
+      .levier h3 {
+        margin-bottom: 10px;
+        color: #e67e22;
+      }
+
+      /* ---- FOOTER ---- */
+      footer {
+        background: #2e2e2e;
+        color: white;
+        text-align: center;
+        padding: 30px 10px;
+        font-size: 0.9em;
+      }
+
+      /* ---- ANIMATIONS ---- */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .fade {
+        animation: fadeIn 1.2s ease-in-out;
+      }
+
+      /* ---- RESPONSIVE ---- */
+      @media (max-width: 768px) {
+        header h1 {
+          font-size: 2em;
+        }
+        section {
+          padding: 60px 5%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <h1>Le design n’est pas que visuel, il est émotionnel.</h1>
+      <p>Exploration du design émotionnel dans l’expérience web.</p>
+      <a href="#intro" class="btn">Découvrir</a>
+    </header>
+
+    <!-- SECTION 1 -->
+    <section id="intro" class="fade">
+      <h2 class="section-title">Qu’est-ce que le design émotionnel ?</h2>
+      <div class="content">
+        <p>
+          Le design émotionnel vise à susciter une réaction affective positive
+          chez l’utilisateur. Il repose sur la psychologie, les couleurs, les
+          formes, et le ton visuel pour créer une connexion humaine entre une
+          interface et son public.
+        </p>
+        <blockquote>
+          <em
+            >“Les gens n’aiment pas seulement les produits qui fonctionnent, ils
+            aiment les produits qui les font se sentir bien.” – Don Norman</em
+          >
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="emotions" class="fade">
+      <h2 class="section-title">Les émotions dans l’expérience utilisateur</h2>
+      <div class="content">
+        <p>
+          Les émotions influencent nos décisions, nos souvenirs et notre
+          perception. Dans le web design, elles guident la navigation, inspirent
+          la confiance et renforcent la fidélité. Un site chaleureux et
+          harmonieux peut transformer une simple visite en expérience mémorable.
+        </p>
+        <p>
+          <strong>Exemples :</strong> Apple séduit par la simplicité, Airbnb
+          inspire la confiance, et Innocent joue sur l’humour et la sympathie.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section id="leviers" class="fade">
+      <h2 class="section-title">Les leviers du design émotionnel</h2>
+      <div class="leviers">
+        <div class="levier">
+          <h3>🎨 Couleurs</h3>
+          <p>
+            Les tons chauds inspirent la convivialité, les bleus la confiance,
+            et les verts la sérénité.
+          </p>
+        </div>
+        <div class="levier">
+          <h3>🔤 Typographie</h3>
+          <p>
+            Les formes arrondies évoquent la douceur, les typographies droites
+            la rigueur.
+          </p>
+        </div>
+        <div class="levier">
+          <h3>💬 Storytelling</h3>
+          <p>
+            Une histoire cohérente et humaine renforce la connexion
+            émotionnelle.
+          </p>
+        </div>
+        <div class="levier">
+          <h3>🖱️ Micro-interactions</h3>
+          <p>
+            Un petit effet de survol, une transition fluide, rendent l’interface
+            plus vivante.
+          </p>
+        </div>
+        <div class="levier">
+          <h3>🔊 Son & mouvement</h3>
+          <p>
+            Un léger son, une animation douce : des détails sensoriels qui
+            marquent la mémoire.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section id="bonnes-pratiques" class="fade">
+      <h2 class="section-title">Bonnes pratiques UX</h2>
+      <div class="content">
+        <ul style="text-align: left; display: inline-block; line-height: 1.8em">
+          <li>✅ Garder une cohérence visuelle et émotionnelle.</li>
+          <li>✅ Alléger les pages pour une navigation fluide.</li>
+          <li>✅ Favoriser la simplicité et la clarté.</li>
+          <li>✅ Utiliser des visuels authentiques, non artificiels.</li>
+          <li>✅ Penser à l’émotion dès la conception du parcours.</li>
+        </ul>
+        <img
+          src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1000&q=80"
+          alt="Design harmonieux"
+        />
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section id="sources" class="fade">
+      <h2 class="section-title">Sources & veille</h2>
+      <div class="content">
+        <p>Quelques références pour approfondir le sujet :</p>
+        <ul style="text-align: left; display: inline-block">
+          <li>
+            <a href="https://www.nngroup.com/" target="_blank"
+              >Nielsen Norman Group (UX)</a
+            >
+          </li>
+          <li><a href="https://uxplanet.org/" target="_blank">UX Planet</a></li>
+          <li>
+            <a href="https://www.smashingmagazine.com/" target="_blank"
+              >Smashing Magazine</a
+            >
+          </li>
+          <li>
+            <a href="https://www.adobe.com/blog/" target="_blank">Adobe Blog</a>
+          </li>
+          <li>
+            <a href="https://www.awwwards.com/" target="_blank"
+              >Awwwards – Web Inspiration</a
+            >
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Projet de veille web – Sébastien Talbot – IFOSUP 2025</p>
+    </footer>
+
+    <!-- JS animations simples -->
+    <script>
+      const faders = document.querySelectorAll(".fade");
+      const appearOptions = { threshold: 0.3, rootMargin: "0px 0px -50px 0px" };
+      const appearOnScroll = new IntersectionObserver(function (
+        entries,
+        observer
+      ) {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      appearOptions);
+      faders.forEach((fader) => {
+        appearOnScroll.observe(fader);
+      });
+    </script>
+  </body>
+</html>
